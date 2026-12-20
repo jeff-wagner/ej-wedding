@@ -53,6 +53,7 @@ home_page <- page_section(
   div(class = "date-display", site$date_display),
   div(class = "caps-sm", site$location),
   uiOutput("countdown"),
+  p(class = "construction-note", site$construction_note),
   if (site$rsvp_open) {
     actionButton("go_rsvp", "RSVP", class = "btn btn-outline-primary btn-rsvp")
   }
@@ -113,7 +114,11 @@ travel_page <- page_section(
     lapply(travel$hotels, function(h) {
       div(
         class = "hotel",
-        tags$a(href = h$url, target = "_blank", rel = "noopener", h$name),
+        if (is.null(h$url)) {
+          span(class = "hotel-name", h$name)
+        } else {
+          tags$a(href = h$url, target = "_blank", rel = "noopener", h$name)
+        },
         p(h$detail)
       )
     })
@@ -199,11 +204,12 @@ ui <- page_navbar(
     )
   ),
   nav_panel("Home", value = "home", home_page),
-  nav_panel("Our Story", value = "story", story_page),
+  # Hidden for save-the-dates; uncomment to restore.
+  # nav_panel("Our Story", value = "story", story_page),
   nav_panel("Weekend", value = "weekend", weekend_page),
   nav_panel("Travel", value = "travel", travel_page),
   nav_panel("RSVP", value = "rsvp", rsvp_page),
-  nav_panel("Registry", value = "registry", registry_page),
+  # nav_panel("Registry", value = "registry", registry_page),
   nav_panel("Community", value = "community", community_page),
   nav_panel("FAQ", value = "faq", faq_page),
   footer = div(

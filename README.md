@@ -6,7 +6,7 @@ A Shiny + bslib site styled after the phalarope illustration and save-the-date.
 
 ```r
 install.packages(c("shiny", "bslib", "bsicons", "googlesheets4", "DT"))
-shiny::runApp("ej-wedding")
+shiny::runApp()   # run from the ej-wedding folder (Positron's default)
 ```
 
 ## Structure

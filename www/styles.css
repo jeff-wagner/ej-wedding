@@ -106,6 +106,7 @@ a:hover { color: var(--sage); }
   color: var(--sage);
 }
 .countdown { margin: 1.75rem 0 1.25rem; font-size: 1.15rem; color: var(--slate); }
+.construction-note { font-style: italic; color: var(--muted); max-width: 32rem; margin: 0 auto 1.5rem; }
 .count-num { font-size: 1.6rem; font-weight: 600; color: var(--rust); }
 
 .btn-rsvp {
@@ -163,7 +164,7 @@ a:hover { color: var(--sage); }
 .info-card h4 { font-weight: 600; }
 .hotel-list { max-width: 36rem; margin: 0 auto; text-align: center; }
 .hotel { margin-bottom: 1.25rem; }
-.hotel a { font-size: 1.3rem; font-weight: 600; text-decoration: none; }
+.hotel a, .hotel-name { font-size: 1.3rem; font-weight: 600; text-decoration: none; }
 .hotel p { margin: 0.1rem 0 0; color: var(--muted); }
 
 /* ---- RSVP ------------------------------------------------------------ */
