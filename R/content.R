@@ -168,8 +168,9 @@ faq <- list(
      # list(q = "Are kids welcome?", a = "[Your policy here.]"),
      list(
           q = "What should I wear?",
-          a = "For the cermony and reception, we are going "Alaska business casual", but feel free to dress however you are most comfortable. Whatever you wear, plan for a lakeside breeze in September."
-     ),
+          a = "For the ceremony and reception, we are going “Alaska business casual”, but feel free to dress however you are most comfortable. Whatever you wear, plan for a lakeside breeze in September."
+     )
+     #,
      # list(q = "Is there parking at the venue?", a = "[Parking details.]"),
      # list(
      #     q = "Why phalaropes?",
