@@ -45,7 +45,7 @@ story <- list(
 events <- list(
      list(
           day = "Friday, Sept 17",
-          time = "TBA",
+          time = "18:00",
           title = "Welcome Drinks & Bonfire",
           place = site$venue,
           note = "Casual. Come say hello after your travels."
@@ -55,7 +55,7 @@ events <- list(
           time = "10:00 - 14:00",
           title = "Choose Your Own Adventure",
           place = site$venue,
-          note = "Spend the late morning & early afternoon hanging out at Sans Souci, or explore New Buffalo and the surrounding area on your own. We're planning to spend the day by the lake at Sans Souci, kayaking, fishing, and playing yard games (weather depending). We'll fire up the grill for lunch; feel free to join us or do your own thing!"
+          note = "Spend the late morning & early afternoon hanging out at Sans Souci, or explore New Buffalo and the surrounding area on your own. Weather depending, we're planning to spend the day by the lake at Sans Souci, kayaking, fishing, and playing yard games. We'll fire up the grill for lunch; feel free to join us or do your own thing! There will be space available on-site if you want to change before the ceremony and reception."
      ),
      list(
           day = "Saturday, Sept 18",
@@ -162,17 +162,17 @@ faq <- list(
      ),
      list(
           q = "Can I bring a plus-one?",
-          a = "If your invitation includes a guest, their name will be on it."
+          a = "Yes! We just ask that you let us know on your RSVP so we can plan accordingly."
      ),
      # Uncomment once decided:
      # list(q = "Are kids welcome?", a = "[Your policy here.]"),
      list(
           q = "What should I wear?",
-          a = "We'll share attire details with the formal invitation. Whatever you wear, plan for a lakeside breeze in September."
+          a = "For the cermony and reception, we are going "Alaska business casual", but feel free to dress however you are most comfortable. Whatever you wear, plan for a lakeside breeze in September."
      ),
      # list(q = "Is there parking at the venue?", a = "[Parking details.]"),
-     list(
-          q = "Why phalaropes?",
-          a = "Phalaropes are shorebirds with reversed roles: the more colorful females court the males. They spin on the water to stir up food. We think they're a pretty good match for us."
-     )
+     # list(
+     #     q = "Why phalaropes?",
+     #     a = "Short answer: we're big bird nerds.\n\nLonger answer: Red-necked phalaropes have been one of Jeff's favorite birds since his first field season studying shorebirds ten years ago. Phalaropes are unique in that females are more colorful than males and lead their courtship. Seein"
+     # )
 )
